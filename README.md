@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nalini-j/Leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/nalini-j/Leetcode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/nalini-j/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/nalini-j/Leetcode/tree/master/0137-single-number-ii) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nalini-j/Leetcode/tree/master/0001-two-sum) |
 | [0229-majority-element-ii](https://github.com/nalini-j/Leetcode/tree/master/0229-majority-element-ii) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nalini-j/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/nalini-j/Leetcode/tree/master/0888-fair-candy-swap) |
