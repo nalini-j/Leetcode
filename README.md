@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/nalini-j/Leetcode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nalini-j/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0888-fair-candy-swap](https://github.com/nalini-j/Leetcode/tree/master/0888-fair-candy-swap) |
+| [0896-monotonic-array](https://github.com/nalini-j/Leetcode/tree/master/0896-monotonic-array) |
 | [1331-rank-transform-of-an-array](https://github.com/nalini-j/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/nalini-j/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/nalini-j/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
