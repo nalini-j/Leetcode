@@ -5,11 +5,12 @@ class Solution {
             map.put(nums[i],i);
         }
         for(int i=0;i<operations.length;i++){
-            int[] op=operations[i];
-            if(map.containsKey(op[0])){
-                nums[map.get(op[0])]=op[1];
-                map.put(op[1],map.get(op[0]));
-            }
+            int old=operations[i][0];
+            int newVal=operations[i][1];
+            int idx=map.get(old);
+            nums[idx]=newVal;
+            map.remove(old);
+            map.put(newVal,idx);
         }
         return nums;
     }
