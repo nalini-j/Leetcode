@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/nalini-j/Leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/nalini-j/Leetcode/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/nalini-j/Leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/nalini-j/Leetcode/tree/master/0389-find-the-difference) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nalini-j/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1021-remove-outermost-parentheses](https://github.com/nalini-j/Leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/nalini-j/Leetcode/tree/master/0001-two-sum) |
 | [0229-majority-element-ii](https://github.com/nalini-j/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/nalini-j/Leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/nalini-j/Leetcode/tree/master/0389-find-the-difference) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nalini-j/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/nalini-j/Leetcode/tree/master/0888-fair-candy-swap) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/nalini-j/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/nalini-j/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/nalini-j/Leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/nalini-j/Leetcode/tree/master/0389-find-the-difference) |
 | [0888-fair-candy-swap](https://github.com/nalini-j/Leetcode/tree/master/0888-fair-candy-swap) |
 | [1331-rank-transform-of-an-array](https://github.com/nalini-j/Leetcode/tree/master/1331-rank-transform-of-an-array) |
