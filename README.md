@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/nalini-j/Leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/nalini-j/Leetcode/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/nalini-j/Leetcode/tree/master/0049-group-anagrams) |
 | [0136-single-number](https://github.com/nalini-j/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/nalini-j/Leetcode/tree/master/0137-single-number-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nalini-j/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/nalini-j/Leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/nalini-j/Leetcode/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/nalini-j/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/nalini-j/Leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/nalini-j/Leetcode/tree/master/0389-find-the-difference) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nalini-j/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nalini-j/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/nalini-j/Leetcode/tree/master/0049-group-anagrams) |
 | [0229-majority-element-ii](https://github.com/nalini-j/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/nalini-j/Leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/nalini-j/Leetcode/tree/master/0389-find-the-difference) |
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/nalini-j/Leetcode/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nalini-j/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/nalini-j/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/nalini-j/Leetcode/tree/master/0242-valid-anagram) |
