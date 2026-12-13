@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/nalini-j/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nalini-j/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/nalini-j/Leetcode/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2325-decode-the-message](https://github.com/nalini-j/Leetcode/tree/master/2325-decode-the-message) |
 | [2942-find-words-containing-character](https://github.com/nalini-j/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/nalini-j/Leetcode/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 | [3498-reverse-degree-of-a-string](https://github.com/nalini-j/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/nalini-j/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/nalini-j/Leetcode/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2295-replace-elements-in-an-array](https://github.com/nalini-j/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2325-decode-the-message](https://github.com/nalini-j/Leetcode/tree/master/2325-decode-the-message) |
 | [2404-most-frequent-even-element](https://github.com/nalini-j/Leetcode/tree/master/2404-most-frequent-even-element) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/nalini-j/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Counting
