@@ -20,12 +20,12 @@ class Solution {
             ques.add(nums.get(digits.charAt(i)-'0'-2));
         }
         //List<String> ans=new ArrayList<>();
-        if(digits.length()==1){
+        /*if(digits.length()==1){
             for(char ch:ques.get(0).toCharArray()){
                 ans.add(ch+"");
             }
             return ans;
-        }
+        }*/
         String str=ques.get(0);
         for(int i=0;i<str.length();i++){
             generate(digits.length(),str.charAt(i)+"",ques,1);
