@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nalini-j/Leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/nalini-j/Leetcode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/nalini-j/Leetcode/tree/master/0049-group-anagrams) |
+| [0078-subsets](https://github.com/nalini-j/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/nalini-j/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/nalini-j/Leetcode/tree/master/0137-single-number-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nalini-j/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/nalini-j/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/nalini-j/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/nalini-j/Leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/nalini-j/Leetcode/tree/master/0191-number-of-1-bits) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nalini-j/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/nalini-j/Leetcode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/nalini-j/Leetcode/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/nalini-j/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0980-unique-paths-iii](https://github.com/nalini-j/Leetcode/tree/master/0980-unique-paths-iii) |
 ## Hamiltonian Path
