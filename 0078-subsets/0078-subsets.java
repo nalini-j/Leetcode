@@ -1,15 +1,15 @@
 class Solution {
     List<List<Integer>> ans =new ArrayList<>();
-    //List<Integer> subAns;
-    void generate(int[] nums,int i,int size){
-        for(int j=0;j<size;j++){
-            List<Integer> subAns=new ArrayList<>(ans.get(j));
-            subAns.add(nums[i]);
-            ans.add(subAns);
-        }
-        if(i<nums.length-1){
-            generate(nums,i+1,ans.size());
+    List<Integer> subAns=new ArrayList<>();
+    void generate(int[] nums,int st){
+        ans.add(new ArrayList<>(subAns));
+        if(st==nums.length){
             return;
+        }
+        for(int i=st;i<nums.length;i++){
+            subAns.add(nums[i]);
+            generate(nums,i+1);
+            subAns.remove(subAns.size()-1);
         }
     }
     public List<List<Integer>> subsets(int[] nums) {
@@ -25,8 +25,7 @@ class Solution {
             }
         }
         return list;*/
-        ans.add(new ArrayList<>());
-        generate(nums,0,ans.size());
+        generate(nums,0);
         return ans;
     }
 }
