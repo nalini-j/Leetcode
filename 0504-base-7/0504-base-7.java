@@ -16,7 +16,7 @@ class Solution {
             num=num/7;
         }
         if(n<0){
-            return String.valueOf("-"+ans.reverse().toString());
+            ans.append("-");
         }
         return ans.reverse().toString();
     }
