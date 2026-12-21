@@ -16,6 +16,9 @@ class Solution {
             return;
         }
         for(int i=st;i<candidates.length;i++){
+            if(candidates[i]>t){
+                continue;
+            }
             subAns.add(candidates[i]);
             generate(candidates,t,i);
             //generate(candidates,t,i+1);
