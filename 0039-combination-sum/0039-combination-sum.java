@@ -1,25 +1,25 @@
 class Solution {
     List<List<Integer>> ans=new ArrayList<>();
     List<Integer> subAns=new ArrayList<>();
-    int sum(List<Integer> subAns){
+    /*int sum(List<Integer> subAns){
         int s=0;
         for(int x:subAns){
             s+=x;
         }
         return s;
-    }
+    }*/
     void generate(int[] candidates,int t,int st){
-        int s=sum(subAns);
-        if(s==t){
+        //int s=sum(subAns);
+        if(t==0){
             ans.add(new ArrayList<>(subAns));
             return;
         }
-        if(s>t){
+        if(t<0){
             return;
         }
         for(int i=st;i<candidates.length;i++){
             subAns.add(candidates[i]);
-            generate(candidates,t,i);
+            generate(candidates,t-candidates[i],i);
             subAns.remove(subAns.size()-1);
         }
     }
