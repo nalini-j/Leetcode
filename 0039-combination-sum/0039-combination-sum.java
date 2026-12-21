@@ -9,17 +9,15 @@ class Solution {
         return s;
     }
     void generate(int[] candidates,int t,int st){
-        if(sum(subAns)==t){
+        int s=sum(subAns);
+        if(s==t){
             ans.add(new ArrayList<>(subAns));
             return;
         }
-        if(sum(subAns)>t){
+        if(s>t){
             return;
         }
         for(int i=st;i<candidates.length;i++){
-            if(candidates[i]>t){
-                continue;
-            }
             subAns.add(candidates[i]);
             generate(candidates,t,i);
             subAns.remove(subAns.size()-1);
