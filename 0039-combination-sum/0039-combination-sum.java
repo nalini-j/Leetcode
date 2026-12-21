@@ -11,6 +11,7 @@ class Solution {
     void generate(int[] candidates,int t,int st){
         if(sum(subAns)==t){
             ans.add(new ArrayList<>(subAns));
+            return;
         }
         if(sum(subAns)>t){
             return;
@@ -21,7 +22,6 @@ class Solution {
             }
             subAns.add(candidates[i]);
             generate(candidates,t,i);
-            //generate(candidates,t,i+1);
             subAns.remove(subAns.size()-1);
         }
     }
