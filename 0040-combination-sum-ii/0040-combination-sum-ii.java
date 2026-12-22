@@ -1,7 +1,7 @@
 class Solution {
     //List<List<Integer>> ans=new ArrayList<>();
     List<Integer> subAns=new ArrayList<>();
-    Set<List<Integer>> ans=new HashSet<>();
+    List<List<Integer>> ans=new ArrayList<>();
     void generate(int[] candidates,int t,int st){
         if(t==0){
             ans.add(new ArrayList<>(subAns));
@@ -23,10 +23,6 @@ class Solution {
     {
         Arrays.sort(candidates);
         generate(candidates,target,0);
-        List<List<Integer>> fin=new ArrayList<>();
-        for(List l:ans){
-            fin.add(l);
-        }
-        return fin;
+        return ans;
     }
 }
