@@ -1,21 +1,15 @@
 class RecentCounter {
-    int counter;
     Queue<Integer> q=new LinkedList<>();
     public RecentCounter() {
-        this.counter=0;
+        
     }
     
     public int ping(int t) {
         q.add(t);
-        int st=t-3000;
-        int end=t;
-        int c=0;
-        for(int x:q){
-            if(x>=st && x<=t){
-                c++;
-            }
+        while(q.peek()<t-3000){
+            q.poll();
         }
-        return c;
+        return q.size();
     }
 }
 
